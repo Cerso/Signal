@@ -1,0 +1,13 @@
+[package]
+name = "madstudio/signal"
+description = ""
+version = "0.1.0"
+
+license = "MIT"
+authors = ["lm-loleris"]
+
+realm = "shared"
+registry = "https://github.com/cerso/signal"
+
+include = ["default.project.json", "src", "src/**", "LICENSE", "wally.toml"]
+private = true
